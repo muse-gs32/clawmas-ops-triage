@@ -1,0 +1,58 @@
+{
+  "incidents": [
+    {
+      "count": 1,
+      "first": "2026-12-17T02:06:02Z",
+      "last": "2026-12-17T02:06:02Z",
+      "evidence": [
+        "2026-12-17T02:06:02Z CRITICAL [worker] queue depth 9412 jobs, consumers stalled"
+      ],
+      "service": "worker",
+      "level": "CRITICAL",
+      "message": "queue depth 9412 jobs, consumers stalled",
+      "severity": 91,
+      "suggested_action": "page owner now; read-only diagnosis first"
+    },
+    {
+      "count": 3,
+      "first": "2026-12-17T02:03:44Z",
+      "last": "2026-12-17T02:07:30Z",
+      "evidence": [
+        "2026-12-17T02:03:44Z ERROR [db] connection timeout after 3000ms to primary",
+        "2026-12-17T02:04:01Z ERROR [db] connection timeout after 5120ms to primary"
+      ],
+      "service": "db",
+      "level": "ERROR",
+      "message": "connection timeout after 3011ms to primary",
+      "severity": 73,
+      "suggested_action": "open ticket with evidence attached"
+    },
+    {
+      "count": 1,
+      "first": "2026-12-17T02:05:19Z",
+      "last": "2026-12-17T02:05:19Z",
+      "evidence": [
+        "2026-12-17T02:05:19Z WARN [cache] eviction rate above threshold 82%"
+      ],
+      "service": "cache",
+      "level": "WARN",
+      "message": "eviction rate above threshold 82%",
+      "severity": 41,
+      "suggested_action": "watch; no action yet"
+    },
+    {
+      "count": 2,
+      "first": "2026-12-17T02:01:11Z",
+      "last": "2026-12-17T02:09:00Z",
+      "evidence": [
+        "2026-12-17T02:01:11Z INFO [api] health check ok",
+        "2026-12-17T02:09:00Z INFO [api] health check ok"
+      ],
+      "service": "api",
+      "level": "INFO",
+      "message": "health check ok",
+      "severity": 7,
+      "suggested_action": "watch; no action yet"
+    }
+  ]
+}

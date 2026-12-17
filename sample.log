@@ -1,0 +1,7 @@
+2026-12-17T02:01:11Z INFO [api] health check ok
+2026-12-17T02:03:44Z ERROR [db] connection timeout after 3000ms to primary
+2026-12-17T02:04:01Z ERROR [db] connection timeout after 5120ms to primary
+2026-12-17T02:05:19Z WARN [cache] eviction rate above threshold 82%
+2026-12-17T02:06:02Z CRITICAL [worker] queue depth 9412 jobs, consumers stalled
+2026-12-17T02:07:30Z ERROR [db] connection timeout after 3011ms to primary
+2026-12-17T02:09:00Z INFO [api] health check ok
